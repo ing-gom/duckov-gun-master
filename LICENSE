@@ -19,16 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-Note on third-party assets:
-
-The MIT license above covers the source code in this repository.
-Some icons under `assets/icon/` are from https://icons8.com and remain subject
-to the Icons8 license. See the "Credits" section of the README.
-
-This project is an unofficial fan modification. "Escape from Duckov" and all
-related assets are the property of TeamSoda. This repository is not affiliated
-with, endorsed by, or sponsored by TeamSoda, and contains no game assets or
-decompiled game code.

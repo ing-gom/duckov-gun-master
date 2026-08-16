@@ -135,7 +135,7 @@ macOS     ~/Library/Logs/TeamSoda/Duckov/Player.log
 
 ## 라이선스
 
-이 리포지토리의 소스 코드는 [MIT](LICENSE) 라이선스를 따릅니다. 서드파티 에셋은 각자의 라이선스를 유지하며, 자세한 내용은 LICENSE 파일 하단을 참고하세요.
+이 리포지토리의 소스 코드는 [MIT](LICENSE) 라이선스를 따릅니다. 서드파티 에셋은 각자의 라이선스를 유지하며, 자세한 내용은 [NOTICE.md](NOTICE.md) 를 참고하세요.
 
 ## 면책 조항
 

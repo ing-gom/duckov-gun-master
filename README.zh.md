@@ -134,7 +134,7 @@ macOS     ~/Library/Logs/TeamSoda/Duckov/Player.log
 
 ## 许可证
 
-本仓库的源代码采用 [MIT](LICENSE) 许可证。第三方资源保留各自的许可证，详见 LICENSE 文件末尾的说明。
+本仓库的源代码采用 [MIT](LICENSE) 许可证。第三方资源保留各自的许可证，详见 [NOTICE.md](NOTICE.md)。
 
 ## 免责声明
 

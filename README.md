@@ -136,7 +136,7 @@ macOS     ~/Library/Logs/TeamSoda/Duckov/Player.log
 
 ## License
 
-[MIT](LICENSE) for the source code in this repository. Third-party assets keep their own licenses — see the note at the bottom of the LICENSE file.
+[MIT](LICENSE) for the source code in this repository. Third-party assets keep their own licenses — see [NOTICE.md](NOTICE.md).
 
 ## Disclaimer
 
