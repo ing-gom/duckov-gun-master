@@ -1,0 +1,252 @@
+proficiency_button_text,熟練度
+GunMaster_ModOptionTitle,槍械大師
+proficiency_stat_window_title,屬性分配
+proficiency_points_label,點數: {0}
+proficiency_manual_mode,手動分配
+proficiency_auto_mode,自動分配
+proficiency_total_exp,總經驗值: {0}
+proficiency_exp_to_next_level,升級所需經驗: {0}
+proficiency_no_stats_available, 無可用的屬性點
+proficiency_reset_button,重置
+proficiency_close_button1,關閉視窗
+proficiency_reset_tooltip_title,重置
+proficiency_reset_tooltip_description,重置所有強化屬性和點數。\\n所有已分配的屬性點將被返還。
+proficiency_reset_tooltip_level,等級: {0}
+proficiency_reset_tooltip_cost_per_point,每點消耗: {0}
+proficiency_reset_tooltip_invested_points,已分配屬性點: {0}
+proficiency_reset_tooltip_total_cost,總重置消耗: {0}
+proficiency_reset_tooltip_no_points,(未分配點數)
+proficiency_reset_button_cost,({0})
+proficiency_reset_button_not_enough_money,[資金不足]
+proficiency_notification_item_not_found,未找到物品。
+proficiency_notification_auto_mode_cannot_invest, 自動分配模式下無法手動投入。請在選項中切換至手動分配模式。
+proficiency_notification_stat_upgrade_success,屬性強化完成！(消耗點數: {0})
+proficiency_notification_stat_upgrade_failed,屬性強化失敗。點數不足。
+proficiency_notification_reset_success,重置完成！已返還 {0} 點數。
+proficiency_notification_reset_success_with_cost,重置完成！已返還 {0} 點數。(消耗: {1})
+proficiency_notification_reset_failed,重置失敗。資金不足。
+proficiency_notification_reset_no_points,沒有可重置的點數。
+proficiency_notification_not_enough_money,"資金不足。需要: {0}, 擁有: {1}"
+proficiency_stat_card_boost,提升: +{0:F1}%
+proficiency_stat_card_upgrade_count,已分配: {0} 次
+proficiency_stat_card_required_points,需要: {0}P
+proficiency_stat_card_tooltip_boost,強化屬性: +{0:F1}%
+proficiency_stat_card_tooltip_upgrade_count,分配次數: {0}
+proficiency_stat_card_tooltip_next_cost,下次分配消耗: {0} 點數
+settings_window_title,槍械大師設定
+settings_toggle_enabled,已啟用
+settings_toggle_disabled,已停用
+Option_AutoStatAllocation,自動屬性分配
+Option_OnePointPerInvestment,每次投資消耗1點
+Option_EnhancementMultiplier,強化倍率
+Option_EnhancementMultiplier_1_0,1.0x
+Option_EnhancementMultiplier_1_5,1.5x
+Option_EnhancementMultiplier_2_0,2.0x
+Option_EnhancementMultiplier_2_5,2.5x
+Option_EnhancementMultiplier_3_0,3.0x
+Option_EnhancementMultiplier_5_0,5.0x
+Option_ExperienceMultiplier,經驗值獲取倍率
+Option_ExperienceMultiplier_1_0,1.0x
+Option_ExperienceMultiplier_1_5,1.5x
+Option_ExperienceMultiplier_2_0,2.0x
+Option_ExperienceMultiplier_3_0,3.0x
+Option_ExperienceMultiplier_5_0,5.0x
+Option_ExperienceMultiplier_10_0,10.0x
+Option_SaveWithBackup,建立備份
+Option_RestoreFromBackup,載入備份檔案
+Option_BackupList,備份檔案清單
+Option_BackupRestoreSuccess,恢復備份成功
+Option_BackupRestoreFailed,恢復備份失敗
+Option_BackupSaveSuccess,備份建立成功
+Option_BackupSaveFailed,備份建立失敗
+Option_NoBackupFiles,無可用備份
+Option_BackupMaintenance,維護
+Option_IconDisplayMode,經驗值圖示顯示
+Option_IconDisplayMode_Disabled,停用
+Option_IconDisplayMode_Right,啟用（右側）
+Option_IconDisplayMode_Left,啟用（左側）
+Option_LevelLimitMode,武器等級限制
+Option_LevelLimitMode_Unlimited,無限制
+Option_LevelLimitMode_50,50級
+Option_LevelLimitMode_100,100級
+Option_StatWindowHotkey,狀態窗快捷鍵
+Option_EnableKKeyShortcut,狀態窗快捷鍵啟用/停用
+Option_EnableHKeyShortcut,里程碑記錄館快捷鍵啟用/停用
+Key_LeftCtrl,左Ctrl
+Key_RightCtrl,右Ctrl
+Key_LeftShift,左Shift
+Key_RightShift,右Shift
+Key_LeftAlt,左Alt
+Key_RightAlt,右Alt
+Key_Return,回車
+Key_Backspace,退格
+Key_Space,空格
+Key_MouseLeft,滑鼠左鍵
+Key_MouseRight,滑鼠右鍵
+Key_MouseMiddle,滑鼠中鍵
+proficiency_page_prev,上一頁
+proficiency_page_next,下一頁
+proficiency_goal_default,目標
+proficiency_goal_total_kills,擊殺數
+proficiency_goal_total_headshots,爆頭數
+proficiency_goal_total_melee_attacks,近戰攻擊
+proficiency_goal_total_rocket_attacks,火箭攻擊
+proficiency_goal_total_damage,總傷害
+proficiency_goal_achieved,已達成
+proficiency_goal_not_achieved,未達成
+proficiency_goal_level_100,達到100級
+proficiency_goal_level_101,達到101級
+proficiency_sidebar_total_kills,總擊殺數
+proficiency_sidebar_total_headshots,總爆頭數
+proficiency_sidebar_total_melee_attacks,總近戰攻擊
+proficiency_sidebar_total_damage,總傷害
+proficiency_sidebar_weapons_at_100,100級武器
+proficiency_sidebar_max_damage_record,最高傷害記錄
+proficiency_detail_back,← 返回
+proficiency_detail_max_level,最高等級: {0}
+proficiency_detail_max_level_alt,最大等級: {0}
+proficiency_detail_kills,擊殺: {0}
+proficiency_detail_damage,傷害: {0}
+proficiency_detail_headshots,爆頭: {0}
+proficiency_detail_melee_attacks,攻擊: {0}
+proficiency_stat_boost_40,屬性強化 40% ({0})
+proficiency_stat_boost_50,屬性強化 50% ({0})
+proficiency_tooltip_max_level,最高等級: {0}
+proficiency_tooltip_exp_bonus,經驗值加成:
+proficiency_tooltip_exp_bonus_half,• 應用到最高等級的一半
+proficiency_tooltip_exp_bonus_max,• 最高支持到60級
+proficiency_tooltip_exp_bonus_current,• 當前加成等級: {0}
+proficiency_notification_goal_achieved_stat,目標達成: {0} {1}
+proficiency_notification_goal_achieved_level_100,目標達成: {0} 達到100級！
+proficiency_notification_goal_achieved_level_101,目標達成: {0} 達到101級！
+proficiency_notification_goal_achieved_level,目標達成: {0} 達到 {1} 級！
+proficiency_notification_goal_achieved_level_generic,目標達成: {0} 等級達成！
+proficiency_notification_goal_achieved_total_kills,目標達成: 總擊殺數 {0} 達成！
+proficiency_notification_goal_achieved_total_headshots,目標達成: 總爆頭數 {0} 達成！
+proficiency_notification_goal_achieved_total_melee,目標達成: 總近戰攻擊次數 {0} 達成！
+proficiency_notification_goal_achieved_total_rocket,目標達成: 總火箭攻擊次數 {0} 達成！
+proficiency_notification_goal_achieved_total_damage,目標達成: 總傷害 {0} 達成！
+proficiency_gauge_all_weapons,所有武器
+proficiency_gauge_weapon_type,{0} 武器
+proficiency_search_label,搜尋:
+proficiency_close_window,關閉視窗
+proficiency_weapon_stats_title,武器統計
+proficiency_no_stats_data,無統計數據
+proficiency_no_items_registered,當前沒有註冊的物品。
+proficiency_help_key_close,"H/F 鍵: 關閉視窗"
+proficiency_sidebar_total_stats,總統計
+proficiency_milestone_record_title,里程碑記錄館
+experience_inheritance_title,經驗傳承
+experience_inheritance_source_info,只能選擇50級或以上的武器。
+experience_inheritance_source,經驗傳承源
+experience_inheritance_target,接收武器
+experience_inheritance_source_empty,點擊選擇
+experience_inheritance_target_empty,點擊選擇
+experience_inheritance_preview_title,傳承預覽
+experience_inheritance_preview_source,源武器
+experience_inheritance_preview_target,目標武器
+experience_inheritance_preview_transfer,傳承經驗
+experience_inheritance_preview_after,傳承後
+experience_inheritance_preview_warning,⚠ 源武器將被重置為原始狀態。
+experience_inheritance_preview_empty,選擇源武器和目標武器以查看預覽。
+experience_inheritance_preview_error,發生錯誤。
+experience_inheritance_transfer,傳承
+experience_inheritance_reset,重置選擇
+experience_inheritance_close_button,X (按F關閉)
+experience_inheritance_source_info_30,只能提取30級或以上的武器。
+experience_inheritance_sort_high,等級從高到低
+experience_inheritance_sort_low,等級從低到高
+experience_inheritance_source_label,熟練度提取源
+experience_inheritance_target_label,熟練度傳承目標
+experience_inheritance_select_all,請選擇所有武器
+experience_inheritance_target_empty_first,請先選擇熟練度提取源武器
+experience_inheritance_target_empty_select,請選擇熟練度傳承目標武器
+experience_inheritance_preview_title_new,傳承預覽
+experience_inheritance_preview_source_label,提取源
+experience_inheritance_preview_target_label,傳承目標
+experience_inheritance_preview_transfer_label,傳承的熟練度
+experience_inheritance_preview_after_label,傳承後預期
+experience_inheritance_preview_warning_new,⚠ 提取源武器的熟練度和屬性將全部重置。
+experience_inheritance_ratio_same_weapon,100% (相同武器)
+experience_inheritance_ratio_same_type,70% (相同類型)
+experience_inheritance_ratio_different,50% (不同類型)
+experience_inheritance_warning_same_weapon,無損失。100%傳承。
+experience_inheritance_warning_same_type,基礎70%傳承。60%機率大成功(100%)傳承。
+experience_inheritance_warning_different,基礎50%傳承。30%機率大成功(100%)傳承。
+experience_inheritance_perfect_transfer,熟練度完整傳承。
+experience_inheritance_great_success,傳承大成功
+experience_inheritance_expected_value,預期數值
+experience_inheritance_completed,傳承完成
+experience_inheritance_level_label,等級
+experience_inheritance_reset_status,已重置
+experience_inheritance_transferred_xp,已傳輸經驗值
+experience_inheritance_received_xp,已接收經驗值
+experience_inheritance_filter_inventory_only,僅背包
+experience_inheritance_filter_all,全部物品
+proficiency_goal_name_kill_master_smg,擊殺大師（衝鋒槍）
+proficiency_goal_desc_kill_master_smg,使用衝鋒槍達成 {0} 總擊殺
+proficiency_goal_name_kill_master_ar,擊殺大師（突擊步槍）
+proficiency_goal_desc_kill_master_ar,使用突擊步槍達成 {0} 總擊殺
+proficiency_goal_name_kill_master_sht,擊殺大師（霰彈槍）
+proficiency_goal_desc_kill_master_sht,使用霰彈槍達成 {0} 總擊殺
+proficiency_goal_name_kill_master_br,擊殺大師（戰鬥步槍）
+proficiency_goal_desc_kill_master_br,使用戰鬥步槍達成 {0} 總擊殺
+proficiency_goal_name_kill_master_snp,擊殺大師（狙擊槍）
+proficiency_goal_desc_kill_master_snp,使用狙擊槍達成 {0} 總擊殺
+proficiency_goal_name_kill_master_mag,擊殺大師（馬格南）
+proficiency_goal_desc_kill_master_mag,使用馬格南達成 {0} 總擊殺
+proficiency_goal_name_kill_master_pst,擊殺大師（手槍）
+proficiency_goal_desc_kill_master_pst,使用手槍達成 {0} 總擊殺
+proficiency_goal_name_kill_master_arr,擊殺大師（弓）
+proficiency_goal_desc_kill_master_arr,使用弓達成 {0} 總擊殺
+proficiency_goal_name_kill_master_pws,擊殺大師（小型能量槍）
+proficiency_goal_desc_kill_master_pws,使用小型能量槍達成 {0} 總擊殺
+proficiency_goal_name_kill_master_melee,擊殺大師（近戰武器）
+proficiency_goal_desc_kill_master_melee,使用近戰武器達成 {0} 總擊殺
+proficiency_points_label_with_free,剩餘點數 : {0}({1})
+proficiency_goal_name_headshot_master_snp,爆頭大師（狙擊槍）
+proficiency_goal_desc_headshot_master_snp,使用狙擊槍達成 {0} 總爆頭
+proficiency_goal_name_headshot_master_mag,爆頭大師（馬格南）
+proficiency_goal_desc_headshot_master_mag,使用馬格南達成 {0} 總爆頭
+proficiency_goal_name_headshot_master_sht,爆頭大師（霰彈槍）
+proficiency_goal_desc_headshot_master_sht,使用霰彈槍達成 {0} 總爆頭
+proficiency_goal_name_headshot_master_arr,爆頭大師（弓）
+proficiency_goal_desc_headshot_master_arr,使用弓達成 {0} 總爆頭
+proficiency_goal_name_headshot_master_pws,爆頭大師（小型能量槍）
+proficiency_goal_desc_headshot_master_pws,使用小型能量槍達成 {0} 總爆頭
+proficiency_goal_name_headshot_master_pst,爆頭大師（手槍）
+proficiency_goal_desc_headshot_master_pst,使用手槍達成 {0} 總爆頭
+proficiency_goal_name_headshot_master_ar,爆頭大師（突擊步槍）
+proficiency_goal_desc_headshot_master_ar,使用突擊步槍達成 {0} 總爆頭
+proficiency_goal_name_headshot_master_smg,爆頭大師（衝鋒槍）
+proficiency_goal_desc_headshot_master_smg,使用衝鋒槍達成 {0} 總爆頭
+proficiency_goal_name_headshot_master_br,爆頭大師（戰鬥步槍）
+proficiency_goal_desc_headshot_master_br,使用戰鬥步槍達成 {0} 總爆頭
+proficiency_goal_name_melee_attack_master,攻擊大師（近戰武器）
+proficiency_goal_desc_melee_attack_master,使用近戰武器達成總計 {0} 次一般攻擊
+proficiency_goal_name_damage_master_smg,傷害大師（衝鋒槍）
+proficiency_goal_desc_damage_master_smg,使用衝鋒槍達成 {0} 總傷害
+proficiency_goal_name_damage_master_ar,傷害大師（突擊步槍）
+proficiency_goal_desc_damage_master_ar,使用突擊步槍達成 {0} 總傷害
+proficiency_goal_name_damage_master_br,傷害大師（戰鬥步槍）
+proficiency_goal_desc_damage_master_br,使用戰鬥步槍達成 {0} 總傷害
+proficiency_goal_name_damage_master_sht,傷害大師（霰彈槍）
+proficiency_goal_desc_damage_master_sht,使用霰彈槍達成 {0} 總傷害
+proficiency_goal_name_damage_master_mag,傷害大師（馬格南）
+proficiency_goal_desc_damage_master_mag,使用馬格南達成 {0} 總傷害
+proficiency_goal_name_damage_master_pws,傷害大師（小型能量槍）
+proficiency_goal_desc_damage_master_pws,使用小型能量槍達成 {0} 總傷害
+proficiency_goal_name_damage_master_melee,傷害大師（近戰武器）
+proficiency_goal_desc_damage_master_melee,使用近戰武器達成 {0} 總傷害
+proficiency_goal_name_damage_master_pst,傷害大師（手槍）
+proficiency_goal_desc_damage_master_pst,使用手槍達成 {0} 總傷害
+proficiency_goal_name_damage_master_arr,傷害大師（弓）
+proficiency_goal_desc_damage_master_arr,使用弓達成 {0} 總傷害
+proficiency_goal_name_damage_master_snp,傷害大師（狙擊槍）
+proficiency_goal_desc_damage_master_snp,使用狙擊槍達成 {0} 總傷害
+proficiency_goal_name_damage_master_rocket_150k,傷害大師（火箭）- 第1階段
+proficiency_goal_desc_damage_master_rocket_150k,使用火箭達成 {0} 總傷害
+proficiency_goal_name_damage_master_rocket_300k,傷害大師（火箭）- 第2階段
+proficiency_goal_desc_damage_master_rocket_300k,使用火箭達成 {0} 總傷害
+proficiency_goal_name_rocket_attack_master,攻擊大師（火箭）
+proficiency_goal_desc_rocket_attack_master,使用火箭達成 {0} 次總攻擊

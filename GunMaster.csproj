@@ -1,0 +1,36 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <Nullable>enable</Nullable>
+    <LangVersion>preview</LangVersion>
+    <ImplicitUsings>true</ImplicitUsings>
+    
+    <!-- DLL filename setting -->
+    <AssemblyName>GunMaster</AssemblyName>
+    
+    <!-- Mod name setting (Ducky SDK required) -->
+    <ModName>GunMaster</ModName>
+    
+    <!-- Build setting: do not treat warnings as errors -->
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    
+    <!-- Continue build even if errors occur (for DLL generation verification) -->
+    <MSBuildTreatWarningsAsErrors>false</MSBuildTreatWarningsAsErrors>
+    
+    <!-- AssemblyInfo.cs를 수동으로 관리하므로 자동 생성 비활성화 -->
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Ducky SDK 패키지 참조 -->
+    <!-- 최신 안정 버전: https://www.nuget.org/packages/Ducky.Sdk -->
+    <PackageReference Include="Ducky.Sdk" Version="0.1.5" />
+    <!-- Harmony 패치 라이브러리 -->
+    <PackageReference Include="Lib.Harmony" Version="2.4.1" />
+  </ItemGroup>
+  
+  <!-- Ducky SDK가 자동으로 Unity 어셈블리를 참조하므로 수동 참조는 필요 없습니다 -->
+
+</Project>
+
